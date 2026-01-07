@@ -1,0 +1,21 @@
+# Model configuration settings
+
+models:
+  default: "gpt-4"
+  available:
+    - gpt-4
+    - gpt-3.5-turbo
+    - claude-3-opus
+    - claude-3-sonnet
+
+parameters:
+  temperature: 0.7
+  max_tokens: 2048
+  top_p: 1.0
+  frequency_penalty: 0.0
+  presence_penalty: 0.0
+
+retry:
+  max_attempts: 3
+  backoff_factor: 2
+  initial_delay: 1

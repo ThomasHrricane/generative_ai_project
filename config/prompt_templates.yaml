@@ -1,0 +1,27 @@
+# Prompt templates configuration
+
+templates:
+  summarization:
+    name: "Text Summarization"
+    file: "summarization.txt"
+    variables:
+      - text
+      - max_length
+  
+  question_answering:
+    name: "Question Answering"
+    file: "qa.txt"
+    variables:
+      - context
+      - question
+
+  code_generation:
+    name: "Code Generation"
+    file: "code_gen.txt"
+    variables:
+      - language
+      - task_description
+
+defaults:
+  output_format: "markdown"
+  include_reasoning: true
